@@ -7,7 +7,7 @@
 
 ---
 
-## 核心能力一览（v0.2.9）
+## 核心能力一览（v0.2.10）
 
 ### 1. 真正独立的手机端 AI 助手
 - **液态玻璃界面与统一服务商目录**：侧边栏、设置与顶部控制栏采用液态玻璃风格，起始页简洁清爽；添加服务商支持按名称搜索与能力筛选，一次配置多能力复用，「本地模型」预设补齐「赛格斯」并给出 24 位配对码输入提示；新增「权限」总览页一键排查。
@@ -26,14 +26,14 @@
 
 ---
 
-## 快速下载与安装（v0.2.9）
+## 快速下载与安装（v0.2.10）
 
 国内用户推荐直接点官网高速节点下载，亦可在 GitHub Releases 下载同源正式签名包：
 
 | 安装包 | 适用机型 | 体积 | 高速下载 |
 |---|---|---|---|
-| `SEGUS-Mobile-0.2.9-universal-release.apk` | 通用全架构正式包（推荐首次安装选择） | 164.3 MB | [国内高速直链](https://segusai.com/download/mobile) · [GitHub 镜像](https://github.com/zhou99999999/SEGUS-Mobile/releases/tag/v0.2.9) |
-| `SEGUS-Mobile-0.2.9-arm64-v8a-release.apk` | 主流 64 位 Android 手机精简正式包 | 152.2 MB | [国内高速直链](https://segusai.com/download/mobile-arm64) · [GitHub 镜像](https://github.com/zhou99999999/SEGUS-Mobile/releases/tag/v0.2.9) |
+| `SEGUS-Mobile-0.2.10-universal-release.apk` | 通用全架构正式包（推荐首次安装选择） | 164.3 MB | [国内高速直链](https://segusai.com/download/mobile) · [GitHub 镜像](https://github.com/zhou99999999/SEGUS-Mobile/releases/tag/v0.2.10) |
+| `SEGUS-Mobile-0.2.10-arm64-v8a-release.apk` | 主流 64 位 Android 手机精简正式包 | 152.2 MB | [国内高速直链](https://segusai.com/download/mobile-arm64) · [GitHub 镜像](https://github.com/zhou99999999/SEGUS-Mobile/releases/tag/v0.2.10) |
 
 - 首次安装时允许系统安装未知来源应用即可；已安装 0.2.8 / 0.2.7 / 0.2.6 等旧版直接覆盖安装，正版授权、模型设置、历史对话与电脑配对记录自动保留。
 - 支持应用内「关于赛格斯 → 检查更新」与自动更新提醒。
@@ -51,7 +51,7 @@
 ## 系统要求与版本信息
 
 - **系统要求**：Android 10（API 29）及以上，兼容主流 arm64 手机与安卓模拟器
-- **当前版本**：**v0.2.9**（`versionCode 51`，包名 `com.segus.assistant`）
+- **当前版本**：**v0.2.10**（`versionCode 52`，包名 `com.segus.assistant`）
 - **使用说明与教程**：[赛格斯手机端产品介绍与 5 步交互教程](https://segusai.com/mobile.html)
 - **更新日志**：[赛格斯官网全版本更新日志](https://segusai.com/changelog.html#mobile-029)
 - **正版激活说明**：[https://segusai.com/activate.html](https://segusai.com/activate.html)
