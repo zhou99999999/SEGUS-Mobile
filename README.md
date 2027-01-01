@@ -60,3 +60,8 @@
 ---
 
 <sub>本仓库用于发布赛格斯 SEGUS 手机端 Android 正式安装包、更新说明与校验文件。桌面端请前往 [zhou99999999/SEGUS](https://github.com/zhou99999999/SEGUS)。</sub>
+
+## 能力介绍与使用说明书
+- 手机端 10 大能力全景、实机界面与 5 步教程：https://segusai.com/mobile.html
+- 手机端使用说明书 PDF（v0.2.12，10 页全功能图解）：https://segusai.com/download/mobile-manual
+
