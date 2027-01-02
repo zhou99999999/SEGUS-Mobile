@@ -3,13 +3,14 @@
 > **装在口袋里的独立 AI 助手，也是电脑端赛格斯的实时双向拍档。**
 > 不连电脑时，它自带独立模型、本地沙箱终端、内置文件阅读器与小应用，直接在手机上帮你办事；连上赛格斯桌面端后，局域网与 4G/5G 外网加密中继自动切换，最高 512 MB 大文件流式互传、电脑交付件应用内直开。
 
-官方网站：[https://segusai.com/mobile.html](https://segusai.com/mobile.html) · 桌面端仓库：[zhou99999999/SEGUS](https://github.com/zhou99999999/SEGUS) · [更新日志](https://segusai.com/changelog.html#mobile-0213)
+官方网站：[https://segusai.com/mobile.html](https://segusai.com/mobile.html) · 桌面端仓库：[zhou99999999/SEGUS](https://github.com/zhou99999999/SEGUS) · [更新日志](https://segusai.com/changelog.html#mobile-0214)
 
 ---
 
 ## 核心能力一览（v0.2.14）
 
 ### 1. 真正独立的手机端 AI 助手
+- **v0.2.14 新特性：实时通话后置摄像头、听写增强与内置自检**：实时通话支持按需开启后置摄像头识别眼前画面并切后台自动关闭；新增语音听写多档位设置与草稿撤销、长任务动态待办清单、来源访问权限与设置变更记录、内置自检诊断页面，并新增 `llama.cpp` 本地模型预设。
 - **液态玻璃界面与统一服务商目录**：侧边栏、设置与顶部控制栏采用液态玻璃风格，起始页简洁清爽；添加服务商支持按名称搜索与能力筛选，一次配置多能力复用，「本地模型」预设补齐「赛格斯」并给出 24 位配对码输入提示；新增「权限」总览页一键排查。
 - **自带独立模型与多模态能力**：自由配置 DeepSeek、通义千问、智谱、OpenAI、Claude、Gemini 等主流模型，支持图文理解、语音聊天、按句无长度上限朗读、AI 电话、引用并批注、左滑引用、自主模式开关、个人记忆、定时任务与自定义人格，离线不连电脑同样全功能可用。
 - **内置本地沙箱终端与多语言支持**：随包内置本地执行环境与交互式终端，可在手机上直接运行 Python、Node 与自动化脚本；支持多语言界面（含简体中文、繁体中文、维吾尔语、英、日、韩等）与离线读屏识别，以及「小应用」轻量工具与可拖动排序侧边栏。
@@ -35,7 +36,7 @@
 | `SEGUS-Mobile-0.2.14-universal-release.apk` | 通用全架构正式包（推荐首次安装选择） | 174.4 MB | [国内高速直链](https://segusai.com/download/mobile) · [GitHub 镜像](https://github.com/zhou99999999/SEGUS-Mobile/releases/tag/v0.2.14) |
 | `SEGUS-Mobile-0.2.14-arm64-v8a-release.apk` | 主流 64 位 Android 手机精简正式包 | 162.3 MB | [国内高速直链](https://segusai.com/download/mobile-arm64) · [GitHub 镜像](https://github.com/zhou99999999/SEGUS-Mobile/releases/tag/v0.2.14) |
 
-- 首次安装时允许系统安装未知来源应用即可；已安装 0.2.8 / 0.2.7 / 0.2.6 等旧版直接覆盖安装，正版授权、模型设置、历史对话与电脑配对记录自动保留。
+- 首次安装时允许系统安装未知来源应用即可；已安装 0.2.13 / 0.2.12 / 0.2.11 及更早旧版直接覆盖安装，正版授权、模型设置、历史对话与电脑配对记录自动保留。
 - 支持应用内「关于赛格斯 → 检查更新」与自动更新提醒。
 
 ---
@@ -51,9 +52,9 @@
 ## 系统要求与版本信息
 
 - **系统要求**：Android 10（API 29）及以上，兼容主流 arm64 手机与安卓模拟器
-- **当前版本**：**v0.2.12**（`versionCode 54`，包名 `com.segus.assistant`）
+- **当前版本**：**v0.2.14**（`versionCode 56`，构建号 `20270102a`，包名 `com.segus.assistant`）
 - **使用说明与教程**：[赛格斯手机端产品介绍与 5 步交互教程](https://segusai.com/mobile.html)
-- **更新日志**：[赛格斯官网全版本更新日志](https://segusai.com/changelog.html#mobile-0213)
+- **更新日志**：[赛格斯官网全版本更新日志](https://segusai.com/changelog.html#mobile-0214)
 - **正版激活说明**：[https://segusai.com/activate.html](https://segusai.com/activate.html)
 - **问题反馈**：[GitHub Issues](https://github.com/zhou99999999/SEGUS-Mobile/issues)
 
